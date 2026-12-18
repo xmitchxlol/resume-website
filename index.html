@@ -1,147 +1,54 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Mitchell Trias | Cyber Operations Student</title>
-
-  <meta
-    name="description"
-    content="Mitchell Trias is a Cyber Operations student at Dakota State University and a U.S. Army Reserve Signal Support Specialist with experience in Linux, networking, and cybersecurity labs."
-  />
-
-  <link rel="stylesheet" href="style.css?v=11" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mitchell Trias is an IT help desk professional, Cyber Operations student at Dakota State University, CompTIA Network+ certified, and U.S. Army Reserve Signal Support Specialist.">
+<meta name="theme-color" content="#0b1018">
+<title>Mitchell Trias | IT & Cyber Operations</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+:root{color-scheme:dark;--bg:#0b1018;--panel:#111a27;--line:#273747;--text:#f0f4f7;--muted:#b0bfd0;--accent:#78f4cc;--subtle:#8497ad;--max:1160px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;scroll-behavior:smooth}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);line-height:1.65}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}button{font:inherit}img{max-width:100%;display:block}h1,h2,h3,p{margin:0}p{color:var(--muted)}ul{margin:0;padding-left:1.1rem;color:var(--muted)}li+li{margin-top:.45rem}::selection{background:var(--accent);color:var(--bg)}.wrap{width:min(var(--max),calc(100% - 64px));margin-inline:auto}.skip{position:absolute;left:16px;top:-80px;background:var(--accent);color:#071510;padding:12px;z-index:100}.skip:focus{top:10px}
+header{border-bottom:1px solid var(--line);background:rgba(11,16,24,.96);position:sticky;top:0;z-index:20}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{display:flex;gap:13px;align-items:center;font-size:15px;font-weight:750;white-space:nowrap}.mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid #43645f;background:#132a29;border-radius:9px;color:var(--accent);font-family:ui-monospace,monospace;font-weight:800;letter-spacing:-1px}.navlinks{display:flex;align-items:center;gap:28px;font-size:14px;color:var(--muted);font-weight:600}.navlinks a{transition:color .2s}.nav-contact{color:var(--accent);border:1px solid #3d675e;padding:8px 16px;border-radius:7px}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 83% 36%,#1a373b 0%,#101b27 32%,transparent 67%),#0b1018}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#768d9d0b 1px,transparent 1px),linear-gradient(90deg,#768d9d0b 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(90deg,transparent 20%,black);pointer-events:none}.hero-grid{position:relative;display:grid;grid-template-columns:1.35fr .85fr;gap:70px;align-items:center;padding-block:96px 80px}.eyebrow{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;color:var(--accent);letter-spacing:.08em;font-weight:600;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:23px;height:1px;background:var(--accent)}.hero h1{font-size:clamp(3rem,6.4vw,6rem);line-height:1.02;letter-spacing:-.065em;margin:20px 0 14px;font-weight:790}.hero h1 span{color:var(--accent)}.hero h2{font-size:clamp(1.25rem,2.6vw,1.8rem);font-weight:580;line-height:1.35;color:#d4e3ed;letter-spacing:-.02em}.hero-copy{max-width:590px;margin:20px 0 28px;font-size:17px;line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:47px;padding:10px 20px;border:1px solid var(--line);border-radius:8px;font-size:15px;font-weight:750;transition:background .18s,transform .18s}.btn:hover{transform:translateY(-2px);background:#1b2d3a}.btn.primary{background:var(--accent);border-color:var(--accent);color:#0a251d}.btn.primary:hover{background:#b3ffe6}.social{margin-top:22px;display:flex;gap:24px;color:var(--muted);font-size:14px;font-weight:600;flex-wrap:wrap}.social a{border-bottom:1px solid #445767}
+.profile{max-width:370px;width:100%;justify-self:center;border:1px solid #385361;border-radius:18px;background:linear-gradient(155deg,#1c3037,#111b28 59%);box-shadow:0 28px 70px #03070b58;position:relative;overflow:hidden}.profile-top{display:flex;justify-content:space-between;align-items:center;padding:14px 19px;border-bottom:1px solid #344b55;font-family:ui-monospace,monospace;font-size:12px;color:var(--muted)}.online{color:var(--accent);display:flex;align-items:center;gap:7px}.online:before{content:"";width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 12px #78f4cc60}.portrait{padding:25px 25px 21px;display:flex;align-items:center;flex-direction:column;text-align:center}.portrait img{width:200px;height:200px;object-fit:cover;border-radius:15px;border:1px solid #79a099;box-shadow:0 12px 30px #0005}.portrait h3{margin-top:17px;font-size:22px;letter-spacing:-.03em}.portrait p{font-size:14px}.profile-data{padding:3px 20px 17px}.profile-data div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px solid #30424e;font-size:13px}.profile-data dt{color:var(--subtle)}.profile-data dd{color:var(--text);font-weight:650;margin:0;text-align:right}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}.stat{padding:22px 26px;border-right:1px solid var(--line);display:flex;align-items:center;gap:14px}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat-icon{width:40px;height:40px;border:1px solid #36594f;border-radius:9px;color:var(--accent);font:700 14px ui-monospace,monospace;display:grid;place-items:center;flex-shrink:0;background:#102522}.stat strong{display:block;font-size:15px}.stat span:last-child{display:block;font-size:13px;color:var(--muted)}
+section{padding:72px 0;scroll-margin-top:84px;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:30px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.13;margin-top:9px;font-weight:760}.section-head p{max-width:420px;font-size:15px}.experience{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:25px;transition:border-color .2s,background .2s}.card:hover{border-color:#4e7974;background:#14202d}.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.company{color:var(--accent);font-weight:700;font-size:15px}.date{color:var(--muted);font-family:ui-monospace,monospace;font-size:12px}.card h3{font-size:22px;line-height:1.3;margin:9px 0 14px;letter-spacing:-.02em}.card ul{font-size:15px}.tagrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}.tag{color:#c3d2de;border:1px solid #344453;background:#0e1722;border-radius:5px;font-size:12px;padding:4px 8px;white-space:normal}.early{margin-top:18px;padding:18px 22px;border:1px solid var(--line);border-radius:10px;color:var(--muted)}.early summary{cursor:pointer;font-weight:650;color:#d4e2ea;font-size:15px}.early-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:19px}.early h3{font-size:16px;color:var(--text)}.early p{font-size:14px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{display:flex;flex-direction:column;overflow:hidden;padding:0}.project-visual{height:150px;background:#0c151d;border-bottom:1px solid var(--line);display:grid;place-items:center;overflow:hidden;position:relative}.project-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#273c421f 1px,transparent 1px),linear-gradient(#273c421f 1px,transparent 1px);background-size:24px 24px}.project-content{padding:22px;flex:1}.project-content h3{margin:0 0 8px;font-size:20px}.project-content p{font-size:15px}.lab-diagram{position:relative;width:85%;max-width:260px;font:11px ui-monospace,monospace;color:var(--accent);text-align:center}.node{border:1px solid #508477;border-radius:5px;background:#122924;padding:7px 10px;display:inline-block}.branch{height:22px;width:1px;background:#508477;margin:auto}.nodes{display:flex;justify-content:space-between;gap:6px;position:relative}.nodes:before{content:"";position:absolute;top:-1px;left:15%;right:15%;height:1px;background:#508477}.nodes .node{font-size:10px;position:relative}.nodes .node:before{content:"";position:absolute;top:-9px;left:50%;height:8px;width:1px;background:#508477}.terminal{position:relative;width:83%;border:1px solid #3e635f;border-radius:8px;background:#101c21;color:#c6d5da;padding:12px;font:11px/1.8 ui-monospace,monospace}.terminal-head{display:flex;gap:5px;margin-bottom:8px}.terminal-head i{width:6px;height:6px;background:#597670;border-radius:50%}.terminal b{color:var(--accent);font-weight:500}.net{position:relative;display:flex;flex-direction:column;gap:12px;width:75%;font:11px ui-monospace,monospace;color:#b8c7d1}.net div{display:flex;align-items:center;gap:10px}.net i{display:grid;place-items:center;border:1px solid #508477;background:#102d2a;color:var(--accent);font-style:normal;width:27px;height:26px;border-radius:5px}.net div:not(:last-child):after{content:"";flex:1;height:1px;background:#476e68}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{border-top:2px solid #477d71;padding:19px 18px;min-height:178px;background:#101924;border-radius:0 0 9px 9px}.skill h3{font-size:16px;margin-bottom:12px}.skill p{font-size:14px;line-height:1.85;color:#c3d0dc}.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.credential{display:flex;gap:18px;align-items:flex-start}.cred-mark{font:700 17px ui-monospace,monospace;color:var(--accent);border:1px solid #3b6b5d;background:#132c28;border-radius:12px;display:grid;place-items:center;flex:0 0 58px;height:58px}.credential h3{font-size:19px;margin:0 0 6px}.credential p{font-size:14px}.credential .state{display:inline-block;font-size:12px;font-weight:750;color:var(--accent);margin-bottom:5px}.credential .state.pending{color:#d6bb80}.edu{grid-column:1/-1}.edu .credential{align-items:center}.contact{padding:70px 0;background:radial-gradient(ellipse at 20% 90%,#17342f,transparent 64%),#101924}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}.contact h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.045em;line-height:1.14;margin:10px 0 12px}.contact p{max-width:540px}.contact .actions{flex-shrink:0}.footer{padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:15px;font-size:13px;color:var(--subtle)}.footer a{font-weight:650}
+@media(max-width:950px){.navlinks{gap:17px}.hero-grid{gap:36px;padding-block:70px}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr 1fr}.projects .project:last-child{grid-column:1/-1}.projects .project:last-child .project-content{max-width:650px}.contact-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:700px){.wrap{width:calc(100% - 36px)}header{position:static}.nav{min-height:64px;flex-wrap:wrap;gap:9px;padding-block:13px}.navlinks{width:100%;justify-content:space-between;gap:8px;font-size:13px;flex-wrap:wrap}.nav-contact{padding:4px 9px}.hero-grid{grid-template-columns:1fr;padding-block:48px 38px;gap:29px}.hero h1{font-size:clamp(3.2rem,11vw,5rem);margin-top:15px}.hero-copy{font-size:16px}.profile{max-width:440px;justify-self:start}.portrait{flex-direction:row;text-align:left;gap:16px;padding:18px 20px}.portrait img{width:108px;height:108px;flex-shrink:0}.portrait h3{margin:0;font-size:20px}.profile-top{padding:10px 17px}.strip{grid-template-columns:1fr;padding:9px 0}.stat,.stat:first-child{border-right:0;border-bottom:1px solid var(--line);padding:13px 0}.stat:last-child{border:0}section{padding:44px 0;scroll-margin-top:15px}.section-head{align-items:flex-start;flex-direction:column;gap:9px;margin-bottom:22px}.experience,.projects,.cred-grid,.early-grid{grid-template-columns:1fr}.projects .project:last-child,.edu{grid-column:auto}.card{padding:20px}.project{padding:0}.skills{gap:10px}.skill{padding:15px;min-height:0}.footer{align-items:flex-start;flex-direction:column}.contact{padding-block:48px}}
+@media(max-width:360px){.wrap{width:calc(100% - 28px)}.skills{grid-template-columns:1fr}.profile-data div{font-size:12px}.navlinks{font-size:12px}.portrait img{width:88px;height:88px}.btn{padding:9px 13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
-
 <body>
-  <header class="site-header">
-    <div class="container header-flex">
-      <div class="header-text">
-        <p class="eyebrow">Portfolio</p>
-        <h1>Mitchell Trias</h1>
-        <p class="subtitle">U.S. Army Reserve Soldier | Cyber Operations Student</p>
-
-        <div class="links">
-          <a href="mailto:mitchell.trias7@gmail.com">mitchell.trias7@gmail.com</a>
-          <span class="dot">•</span>
-          <a href="https://github.com/xmitchxlol" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <span class="dot">•</span>
-          <a href="https://www.linkedin.com/in/mitchelltrias" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        </div>
-      </div>
-
-      <img src="mitchell2.jpg" alt="Portrait of Mitchell Trias" class="header-photo" />
-    </div>
-  </header>
-
-  <main class="container">
-    <section>
-      <h2>Professional Summary</h2>
-      <p>
-        I am a Cyber Operations student at Dakota State University and a U.S. Army Reserve
-        Signal Support Specialist with a strong interest in cybersecurity, networking, and defensive security operations.
-      </p>
-      <p>
-        My experience includes hands-on work with Linux, virtual machines, networking fundamentals,
-        and lab-based security environments. I am focused on building a strong technical foundation
-        while continuing to develop discipline, adaptability, and leadership through military service.
-      </p>
-      <p>
-        My long-term goal is to contribute to cybersecurity efforts in the federal, defense,
-        or national security space.
-      </p>
-    </section>
-
-    <section>
-      <h2>Technical Skills</h2>
-      <ul>
-        <li>Linux administration fundamentals: Ubuntu, Kali, terminal usage, packages, permissions, and services</li>
-        <li>Windows systems: basic administration, troubleshooting, and end-user support</li>
-        <li>Networking fundamentals: TCP/IP, DNS, DHCP, subnetting, routing, and switching concepts</li>
-        <li>Virtualization: Windows and Linux virtual machines using VirtualBox and VMware</li>
-        <li>Cybersecurity labs: network defense, ethical hacking fundamentals, and legal lab-based security practice</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Professional Experience</h2>
-
-      <div class="role">
-        <h3>25U Signal Support Specialist | U.S. Army Reserve</h3>
-        <p class="meta">Feb 2024 – Present • Sioux Falls, South Dakota</p>
-        <ul>
-          <li>Operate, maintain, and troubleshoot communications systems in support of mission requirements.</li>
-          <li>Assist with the setup and management of networking equipment, including routers, switches, and wireless systems.</li>
-          <li>Apply security standards and operational discipline when handling sensitive communications and information.</li>
-          <li>Strengthen teamwork, accountability, and problem-solving skills in mission-focused environments.</li>
-        </ul>
-      </div>
-
-      <div class="role">
-        <h3>Employee | Country Corner</h3>
-        <p class="meta">Feb 2021 – Jan 2026 • Estelline, South Dakota</p>
-        <ul>
-          <li>Provided dependable customer service in a fast-paced retail environment.</li>
-          <li>Handled transactions accurately while supporting day-to-day store operations.</li>
-          <li>Maintained a clean, organized, and customer-ready workspace.</li>
-        </ul>
-      </div>
-
-      <div class="role">
-        <h3>Cashier | Hy-Vee, Inc.</h3>
-        <p class="meta">Mar 2023 – Mar 2024 • Brookings, South Dakota</p>
-        <ul>
-          <li>Delivered professional customer service in a high-volume checkout environment.</li>
-          <li>Processed transactions efficiently while maintaining accuracy and attention to detail.</li>
-          <li>Worked with team members to support smooth front-end operations.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Education</h2>
-
-      <div class="role">
-        <h3>Dakota State University</h3>
-        <p class="meta">B.S. in Cyber Operations • 2026 – 2030</p>
-        <p>
-          Coursework and training focused on cybersecurity, networking, operating systems,
-          and cyber defense principles.
-        </p>
-      </div>
-
-      <div class="role">
-        <h3>Estelline Public School</h3>
-        <p class="meta">High School Diploma • 2021 – 2025</p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Certifications &amp; Technical Projects</h2>
-      <ul>
-        <li><strong>CompTIA Network+</strong> — Completed Apr 14, 2026</li>
-        <li><strong>CompTIA Security+</strong> — Planned</li>
-        <li><strong>CyberPatriot</strong> — Experience with network defense and Windows Server lab environments</li>
-        <li><strong>Home Lab</strong> — Built and maintained Windows and Linux virtual machines for networking and cybersecurity practice</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Contact</h2>
-      <p>
-        Email: <a href="mailto:mitchell.trias7@gmail.com">mitchell.trias7@gmail.com</a><br />
-        GitHub: <a href="https://github.com/xmitchxlol" target="_blank" rel="noopener noreferrer">xmitchxlol</a><br />
-        LinkedIn: <a href="https://www.linkedin.com/in/mitchelltrias" target="_blank" rel="noopener noreferrer">mitchelltrias</a>
-      </p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Mitchell Trias</p>
-    </div>
-  </footer>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="#top"><span class="mark" aria-hidden="true">MT.</span>Mitchell Trias</a><div class="navlinks"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a class="nav-contact" href="#contact">Contact</a></div></nav></header>
+<main id="main">
+<div class="hero" id="top"><div class="wrap hero-grid"><div><div class="eyebrow">IT &amp; Cyber Operations</div><h1>Mitchell<br><span>Trias.</span></h1><h2>IT support professional.<br>Future systems and security specialist.</h2><p class="hero-copy">I troubleshoot real-world IT problems, build hands-on infrastructure labs, and study Cyber Operations at Dakota State University. I also serve as a Signal Support Specialist in the U.S. Army Reserve.</p><div class="actions"><a class="btn primary" href="#experience">Explore my experience</a><a class="btn" href="#projects">View projects</a></div><div class="social"><a href="https://www.linkedin.com/in/mitchelltrias" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/xmitchxlol" target="_blank" rel="noopener noreferrer">GitHub</a><a href="mailto:mitchell.trias7@gmail.com">Email</a></div></div>
+<aside class="profile" aria-label="Professional profile"><div class="profile-top"><span>PROFILE / MT</span><span class="online">Active in IT</span></div><div class="portrait"><img src="mitchell2.jpg" width="200" height="200" alt="Portrait of Mitchell Trias"><div><h3>Mitchell Trias</h3><p>Sioux Falls, South Dakota</p></div></div><dl class="profile-data"><div><dt>Current role</dt><dd>IT Help Desk</dd></div><div><dt>Education</dt><dd>DSU · Cyber Operations</dd></div><div><dt>Military service</dt><dd>Army Reserve · 25U</dd></div><div><dt>Certification</dt><dd>CompTIA Network+</dd></div></dl></aside></div></div>
+<div class="wrap strip" aria-label="Career highlights"><div class="stat"><span class="stat-icon" aria-hidden="true">N+</span><div><strong>CompTIA Network+</strong><span>Certified April 2026</span></div></div><div class="stat"><span class="stat-icon" aria-hidden="true">IT</span><div><strong>MSP Help Desk</strong><span>Professional IT experience</span></div></div><div class="stat"><span class="stat-icon" aria-hidden="true">25U</span><div><strong>U.S. Army Reserve</strong><span>Signal Support Specialist</span></div></div></div>
+<section id="experience" class="wrap"><div class="section-head"><div><div class="eyebrow">Career</div><h2>Professional experience</h2></div><p>Supporting users and systems in civilian IT and military communications environments.</p></div><div class="experience">
+<article class="card"><div class="card-top"><span class="company">Advanced Tech Inc.</span><span class="date">Oct 2026 – Present</span></div><h3>IT Help Desk</h3><ul><li>Provide remote technical support for Windows endpoints, applications, connectivity, and account access in an MSP environment.</li><li>Troubleshoot Microsoft 365, Outlook, Entra ID, and MFA authentication issues.</li><li>Use PowerShell, Kaseya VSA, and event logs to investigate system issues, apply targeted remediation, and verify results.</li><li>Document incidents and resolutions in Autotask and IT Glue.</li></ul><div class="tagrow"><span class="tag">Kaseya VSA</span><span class="tag">PowerShell</span><span class="tag">Microsoft 365</span><span class="tag">IT Glue</span></div></article>
+<article class="card"><div class="card-top"><span class="company">U.S. Army Reserve</span><span class="date">Feb 2024 – Present</span></div><h3>25U Signal Support Specialist</h3><ul><li>Operate, maintain, and troubleshoot communication systems in support of mission requirements.</li><li>Assist with networking equipment, routers, switches, and wireless systems.</li><li>Apply information security practices and operational discipline when working with communications equipment.</li><li>Army Achievement Medal recipient, August 2026.</li></ul><div class="tagrow"><span class="tag">Communications</span><span class="tag">Networking</span><span class="tag">Troubleshooting</span><span class="tag">SPC / E-4</span></div></article></div>
+<details class="early"><summary>Earlier customer service experience</summary><div class="early-grid"><div><h3>Country Corner</h3><p>Employee · Feb 2021 – Jan 2026</p><p>Customer service, transactions, and daily store operations.</p></div><div><h3>Hy-Vee, Inc.</h3><p>Cashier · Mar 2023 – Mar 2024</p><p>Customer service, accurate transactions, and front-end teamwork.</p></div></div></details></section>
+<section id="projects" class="wrap"><div class="section-head"><div><div class="eyebrow">Hands-on work</div><h2>Technical projects</h2></div><p>Practical learning focused on system administration, infrastructure, and defensive security.</p></div><div class="projects">
+<article class="card project"><div class="project-visual" aria-hidden="true"><div class="lab-diagram"><div class="node">Managed switch</div><div class="branch"></div><div class="nodes"><div class="node">Proxmox</div><div class="node">Linux</div><div class="node">Windows</div></div></div></div><div class="project-content"><h3>Virtualized homelab</h3><p>Building a multi-node lab using a managed switch, Proxmox, and Windows and Linux systems. The next phase focuses on centralized identity, DNS, and security monitoring.</p><div class="tagrow"><span class="tag">Proxmox</span><span class="tag">Virtualization</span><span class="tag">Networking</span></div></div></article>
+<article class="card project"><div class="project-visual" aria-hidden="true"><div class="terminal"><div class="terminal-head"><i></i><i></i><i></i></div><div><b>PS&gt;</b> Get-Service</div><div><b>PS&gt;</b> Get-WinEvent</div><div><b>PS&gt;</b> Test-NetConnection</div><div style="color:#78f4cc">Inspect · Diagnose · Verify</div></div></div><div class="project-content"><h3>Endpoint troubleshooting</h3><p>Developing repeatable PowerShell diagnostics for disk usage, application conflicts, service health, and endpoint connectivity, with an emphasis on verification and documentation.</p><div class="tagrow"><span class="tag">PowerShell</span><span class="tag">Windows</span><span class="tag">RMM</span></div></div></article>
+<article class="card project"><div class="project-visual" aria-hidden="true"><div class="net"><div><i>01</i> Inspect configuration</div><div><i>02</i> Analyze behavior</div><div><i>03</i> Test in isolation</div></div></div><div class="project-content"><h3>Cybersecurity labs</h3><p>Academic and independent security practice in controlled environments, including Linux permissions, network defense, software security, and memory-safety concepts.</p><div class="tagrow"><span class="tag">Linux</span><span class="tag">CyberPatriot</span><span class="tag">Software security</span></div></div></article>
+</div></section>
+<section id="skills" class="wrap"><div class="section-head"><div><div class="eyebrow">Technical toolkit</div><h2>Skills &amp; technologies</h2></div><p>Professional support tools and technologies developed through coursework and personal labs.</p></div><div class="skills">
+<article class="skill"><h3>Endpoint &amp; systems</h3><p>Windows troubleshooting<br>Linux fundamentals<br>PowerShell scripting<br>Event logs &amp; services</p></article>
+<article class="skill"><h3>Networking</h3><p>TCP/IP, DNS, DHCP<br>Subnetting &amp; switching<br>Connectivity diagnostics<br>UniFi network management</p></article>
+<article class="skill"><h3>Identity &amp; support</h3><p>Microsoft 365 &amp; Outlook<br>Microsoft Entra ID &amp; MFA<br>Kaseya VSA &amp; Autotask<br>IT Glue</p></article>
+<article class="skill"><h3>Infrastructure &amp; security</h3><p>Proxmox, VirtualBox, VMware<br>Ubuntu &amp; Kali Linux<br>Security lab environments<br>C++ fundamentals</p></article></div></section>
+<section id="credentials" class="wrap"><div class="section-head"><div><div class="eyebrow">Education &amp; development</div><h2>Credentials</h2></div></div><div class="cred-grid">
+<article class="card credential"><span class="cred-mark" aria-hidden="true">N+</span><div><span class="state">CERTIFIED</span><h3>CompTIA Network+</h3><p>Earned April 14, 2026</p><p>Networking fundamentals, operations, security, and troubleshooting.</p></div></article>
+<article class="card credential"><span class="cred-mark" aria-hidden="true">S+</span><div><span class="state pending">IN PROGRESS</span><h3>CompTIA Security+</h3><p>Currently preparing for certification.</p><p>Targeting security operations and core security concepts.</p></div></article>
+<article class="card credential edu"><span class="cred-mark" aria-hidden="true">DSU</span><div><h3>Dakota State University</h3><p>B.S. in Cyber Operations · In progress</p><p>Relevant coursework: Software Security, Operating Environments, Data Structures. Continuing to build expertise in networking, systems, and cyber defense.</p></div></article></div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow">Contact</div><h2>Let's connect.</h2><p>Interested in systems administration, cybersecurity, and opportunities to contribute to secure and reliable infrastructure.</p></div><div class="actions"><a href="mailto:mitchell.trias7@gmail.com" class="btn primary">Email me</a><a href="https://www.linkedin.com/in/mitchelltrias" class="btn" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/xmitchxlol" class="btn" target="_blank" rel="noopener noreferrer">GitHub</a></div></div></section></main>
+<footer class="wrap footer"><span>© 2026 Mitchell Trias</span><a href="#top">Back to top</a></footer>
 </body>
 </html>
