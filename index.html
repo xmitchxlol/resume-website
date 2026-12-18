@@ -177,10 +177,12 @@ h1{font-size:clamp(74px,18vw,106px);margin-bottom:22px}
 .contact-inner .btn{font-size:15px;min-height:45px}
 .foot{font-size:13px}.block{padding:64px 0}
 }
-@media(max-width:385px){
+@media(max-width:410px){
+nav{gap:5px}.brand,nav .btn{white-space:nowrap}
 .brand{font-size:16px}.logo{width:30px}nav .btn{padding:0 9px;font-size:12px}nav .btn svg{display:none}
 .intro .btn{gap:6px;padding:0 9px;font-size:14px}.social{gap:14px}.tools{grid-template-columns:1fr}
 }
+@media(max-width:349px){.brand{font-size:14px;gap:5px}.logo{width:25px}nav .btn{padding:0 7px}}
 @media(prefers-reduced-motion:no-preference){
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .intro,.hardware,.notes,#part{animation:rise .55s ease-out}
